@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>甜瓜影院免费观看电视剧高清_在线高清追剧平台_免费电视剧资源推荐</title>
+<meta name="description" content="甜瓜影院免费观看电视剧高清，汇聚热门国产剧、美剧、韩剧与经典老剧，支持在线高清观看与多端适配，片单精选、剧集解析、观剧指南一站获取。">
+<meta name="keywords" content="甜瓜影院,免费观看电视剧,高清电视剧,在线追剧,电视剧资源">
+<link rel="canonical" href="https://www.tianguayingyuan.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="甜瓜影院免费观看电视剧高清_在线高清追剧平台">
+<meta property="og:description" content="甜瓜影院免费观看电视剧高清，热门剧集精选片单与观剧指南。">
+<style>
+:root{
+  --primary:#1f7a6b;
+  --primary-dark:#14564c;
+  --primary-light:#3aa58f;
+  --accent:#f0a63c;
+  --ink:#1c2b2a;
+  --ink-soft:#415857;
+  --muted:#6d8382;
+  --line:#d9e5e2;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,86,76,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--primary)}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.7rem 1.2rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--primary-dark)}
+.logo .melon{
+  width:32px;height:32px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,var(--primary-light),var(--primary-dark));
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.35rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--primary);color:#fff}
+.nav-links a.active{background:var(--primary-light);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#14564c 0%,#1f7a6b 55%,#2f9c86 100%);
+  color:#eaf7f4;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(240,166,60,.30),transparent 68%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.6rem);line-height:1.35;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero .tag{
+  display:inline-block;background:rgba(240,166,60,.22);border:1px solid rgba(240,166,60,.6);
+  color:#ffe9c9;padding:.25rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:1px;
+}
+.hero p{color:#d3ece6;max-width:36em;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2508}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(240,166,60,.4);color:#3a2508}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{display:flex;justify-content:space-between;gap:.6rem;font-size:.85rem;color:#d8f0ea;margin-top:.7rem}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--primary);font-weight:700;letter-spacing:2px;font-size:.82rem;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:.3rem 0 .6rem;line-height:1.4}
+.section-head p{margin:0;color:var(--ink-soft)}
+.alt-bg{background:#eaf4f1}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-2.2rem;position:relative;z-index:2}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  border-top:4px solid var(--primary-light);
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,outline-color .22s;
+  border:1px solid transparent;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 38px rgba(20,86,76,.16);border-color:var(--primary-light)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--muted)}
+.chip{
+  background:#e3f2ee;color:var(--primary-dark);padding:.12rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.4rem}
+
+/* like / collect */
+.icon-btn{
+  background:#eef7f4;border:1px solid var(--line);color:var(--primary-dark);
+  border-radius:999px;padding:.35rem .8rem;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:background .18s,color .18s,transform .18s;
+}
+.icon-btn:hover{background:var(--primary-light);color:#fff}
+.icon-btn.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.icon-btn:active{transform:scale(.95)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.empty-tip{display:none;color:var(--muted);padding:1.4rem;text-align:center;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* Article */
+.article-box{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1.4rem,3vw,2.4rem)}
+.article-box h3{margin-top:1.6rem;font-size:1.15rem;color:var(--primary-dark)}
+.article-box h3:first-child{margin-top:0}
+.article-box p{margin:.6rem 0;color:var(--ink-soft)}
+.article-box ul{color:var(--ink-soft);padding-left:1.2rem}
+.article-box li{margin:.35rem 0}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:2.1rem 3rem 1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;position:relative;
+  padding:1rem 3rem 1rem 1.2rem;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.4rem;color:var(--primary);font-weight:400;transition:transform .22s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#14564c,#1f7a6b 60%,#2f9c86);
+  color:#eaf7f4;text-align:center;border-radius:var(--radius);
+  padding:clamp(2rem,5vw,3.2rem) 1.4rem;
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .7rem}
+.cta p{color:#cfeae3;max-width:40rem;margin:0 auto 1.5rem}
+
+/* Footer */
+footer{background:#0f3f38;color:#bcd9d2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#eaf7f4;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:.35rem 0;font-size:.9rem}
+footer a{color:#bcd9d2}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.2rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#93b8b1}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0f3f38;color:#eaf7f4;padding:.7rem 1.3rem;border-radius:999px;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,86,76,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,63,56,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:.1rem 0 .6rem;color:var(--primary-dark)}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:.3rem 0 .9rem}
+.modal textarea,.modal input{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.92rem;margin-bottom:.8rem;resize:vertical;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.btn-line{background:#eef7f4;color:var(--primary-dark);border:1px solid var(--line)}
+.btn-line:hover{background:#dcefe9;color:var(--primary-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:.6rem 1rem 1rem;gap:.2rem;box-shadow:0 14px 30px rgba(20,86,76,.16);
+    display:none;border-bottom:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;margin-top:-1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="甜瓜影院首页">
+      <span class="melon" aria-hidden="true"></span>甜瓜影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hot">热播精选</a></li>
+        <li><a href="#library">剧库检索</a></li>
+        <li><a href="#guide">观剧指南</a></li>
+        <li><a href="#quality">高清体验</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">高清在线 · 追剧不打烊</span>
+        <h1 id="heroTitle">甜瓜影院免费观看电视剧高清，把一整年的好剧装进你的播放列表</h1>
+        <p>甜瓜影院专注电视剧高清在线观看体验，从国产现实题材到海外悬疑佳剧，按题材、年份与口碑精细编排。打开页面即可浏览精选片单、逐集解析与追剧提醒，让每一次点开都找到值得看下去的故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入剧库检索</a>
+          <a class="btn btn-ghost" href="#hot">查看本周热播</a>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="甜瓜影院高清电视剧播放界面的家庭客厅大屏场景" loading="eager" width="900" height="560">
+        <figcaption class="cap"><span>客厅大屏 · 高清画质</span><span>甜瓜影院片单</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat"><strong>12,800+</strong><span>收录电视剧集</span></div>
+      <div class="stat"><strong>1080P</strong><span>高清基础画质</span></div>
+      <div class="stat"><strong>36</strong><span>细分题材标签</span></div>
+      <div class="stat"><strong>每日</strong><span>片单与解析更新</span></div>
+    </div>
+  </div>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Weekly Picks</span>
+        <h2 id="hotTitle">本周热播精选：甜瓜影院免费观看电视剧高清片单</h2>
+        <p>以下片单围绕近期讨论度较高的剧集展开，涵盖都市情感、悬疑推理、年代群像与轻喜剧四类方向。点击卡片下方的心形按钮可记录你的兴趣，收藏状态会在本机保留。</p>
+      </div>
+      <div class="grid-3" id="hotGrid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院都市情感剧《长街有风》高清剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>《长街有风》· 都市情感</h3>
+            <div class="meta"><span class="chip">都市</span><span class="chip">40集</span><span>口碑 8.6</span></div>
+            <p>以老城区改造为背景，讲述三代街坊在搬迁与留守之间的选择。甜瓜影院提供高清版本与分集剧情提要，适合喜欢生活流叙事的观众。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-likes="1284">♡ 想看 <span class="num">1284</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院悬疑推理剧《雾港来信》高清剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>《雾港来信》· 悬疑推理</h3>
+            <div class="meta"><span class="chip">悬疑</span><span class="chip">24集</span><span>口碑 8.9</span></div>
+            <p>一封迟到十二年的信件牵出旧案，双线叙事在潮湿港城展开。甜瓜影院整理人物关系图与时间线，帮助观众在追剧时理清线索。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-likes="2037">♡ 想看 <span class="num">2037</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院年代群像剧《旧巷灯明》高清剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>《旧巷灯明》· 年代群像</h3>
+            <div class="meta"><span class="chip">年代</span><span class="chip">36集</span><span>口碑 8.4</span></div>
+            <p>从一间照相馆的兴衰看城市三十年变迁，配角线索丰富。甜瓜影院为每集补充时代背景注脚，让年代剧的细节更容易读懂。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-likes="968">♡ 想看 <span class="num">968</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院轻喜剧《合租第N种方式》高清剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>《合租第N种方式》· 轻喜剧</h3>
+            <div class="meta"><span class="chip">喜剧</span><span class="chip">20集</span><span>口碑 8.1</span></div>
+            <p>四位年轻人在同一屋檐下重新学习生活，节奏轻快、单集主题清晰。甜瓜影院按“下饭剧”标签归类，适合碎片时间轻松观看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-likes="756">♡ 想看 <span class="num">756</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1594909124786-6fd7b74f8de5?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院海外佳剧《山脊之上》高清剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>《山脊之上》· 海外佳剧</h3>
+            <div class="meta"><span class="chip">冒险</span><span class="chip">12集</span><span>口碑 8.7</span></div>
+            <p>高原救援队与小镇居民的双线故事，镜头语言干净利落。甜瓜影院提供中文字幕与剧情速览，方便不同语言习惯的观众观看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-likes="1432">♡ 想看 <span class="num">1432</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院职场剧《议事厅外》高清剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>《议事厅外》· 职场群像</h3>
+            <div class="meta"><span class="chip">职场</span><span class="chip">30集</span><span>口碑 8.3</span></div>
+            <p>围绕城市公共事务展开的专业剧，从会议室走向社区现场。甜瓜影院整理每集议题背景，让职场剧中的专业讨论更易理解。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-likes="1105">♡ 想看 <span class="num">1105</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="alt-bg" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Drama Library</span>
+        <h2 id="libTitle">剧库检索：按题材快速找到想看的电视剧</h2>
+        <p>输入剧名、演员或题材关键词，即可在下方剧库中即时筛选；也可以点击标签按钮切换分类。检索结果完全在浏览器端完成，无需等待加载。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索剧名、题材或主演，如：悬疑 / 长街有风" aria-label="搜索剧名、题材或主演">
+        <button class="filter-btn active" type="button" data-filter="all">全部</button>
+        <button class="filter-btn" type="button" data-filter="都市">都市</button>
+        <button class="filter-btn" type="button" data-filter="悬疑">悬疑</button>
+        <button class="filter-btn" type="button" data-filter="年代">年代</button>
+        <button class="filter-btn" type="button" data-filter="喜剧">喜剧</button>
+        <button class="filter-btn" type="button" data-filter="海外">海外</button>
+      </div>
+      <div class="grid-3" id="libGrid">
+        <article class="card" data-cat="都市" data-text="长街有风 都市 三代 老城区 生活流">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院都市生活流电视剧《长街有风》剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>长街有风</h3>
+            <div class="meta"><span class="chip">都市</span><span>40集 · 生活流</span></div>
+            <p>老城区街坊群像，三代人的搬迁与守候，适合喜欢细水长流叙事的观众。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="悬疑" data-text="雾港来信 悬疑 推理 双线 旧案">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院悬疑推理电视剧《雾港来信》剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <div class="meta"><span class="chip">悬疑</span><span>24集 · 双线推理</span></div>
+            <p>迟到十二年的信件与旧案重查，港城雾气中的线索层层展开。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="年代" data-text="旧巷灯明 年代 群像 照相馆 城市变迁">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院年代群像电视剧《旧巷灯明》剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>旧巷灯明</h3>
+            <div class="meta"><span class="chip">年代</span><span>36集 · 群像</span></div>
+            <p>一间照相馆里的城市三十年，时代背景注脚丰富，细节耐看。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="喜剧" data-text="合租第N种方式 喜剧 轻喜剧 都市青年 下饭剧">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院轻喜剧《合租第N种方式》剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>合租第N种方式</h3>
+            <div class="meta"><span class="chip">喜剧</span><span>20集 · 下饭剧</span></div>
+            <p>四位年轻人的屋檐生活，单集主题清晰，适合碎片时间轻松观看。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="海外" data-text="山脊之上 海外 冒险 救援 字幕">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院海外冒险剧《山脊之上》剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>山脊之上</h3>
+            <div class="meta"><span class="chip">海外</span><span>12集 · 冒险</span></div>
+            <p>高原救援队与小镇居民的双线故事，中文字幕与剧情速览同步提供。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="都市" data-text="议事厅外 都市 职场 公共事务 群像">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院都市职场剧《议事厅外》剧照" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>议事厅外</h3>
+            <div class="meta"><span class="chip">都市</span><span>30集 · 职场</span></div>
+            <p>从会议室走向社区现场，专业议题背景解读让剧情更好懂。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的剧集，换个关键词试试，例如“悬疑”或“职场”。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2 id="guideTitle">观剧指南：怎样在甜瓜影院高效追完一部剧</h2>
+        <p>追剧不只是点开播放。合理的节奏安排、清晰的剧情梳理与稳定的观看习惯，能让一部好剧的体验完整许多。以下内容围绕甜瓜影院免费观看电视剧高清的实际使用场景展开。</p>
+      </div>
+      <div class="grid-2">
+        <div class="article-box">
+          <h3>一、先看剧情速览，再决定是否入坑</h3>
+          <p>甜瓜影院为每部剧集提供不超过三百字的故事速览与题材标签。建议先看速览与前三集简介，判断叙事节奏是否符合自己的偏好。悬疑剧适合先了解人物关系图，年代剧适合先读时代背景注脚，轻喜剧则可以直接从任意一集切入。</p>
+          <h3>二、用标签与检索建立自己的片单</h3>
+          <p>剧库检索支持剧名、题材和主演关键词组合，例如输入“都市 群像”可以快速缩小范围。点击分类按钮后会即时过滤结果，配合收藏按钮，能逐步形成个人化的待看列表。收藏状态保存在本机浏览器，下次打开仍然可见。</p>
+          <h3>三、合理安排单次观看时长</h3>
+          <ul>
+            <li>长剧集建议单次观看两到三集，留出消化剧情的时间。</li>
+            <li>悬疑剧尽量在剧情线索密集处暂停，回看人物关系更清晰。</li>
+            <li>海外剧可先看剧情速览，再决定是否开启字幕逐集追看。</li>
+            <li>轻喜剧适合午休或通勤时段，单集时长友好，打断成本低。</li>
+          </ul>
+          <p>把观剧当成一段有节奏的陪伴，而不是任务清单。甜瓜影院希望每一次打开页面，都能帮你更快找到当下最想看的那一部。</p>
+        </div>
+        <div class="article-box">
+          <h3>四、高清观看的画质与设备建议</h3>
+          <p>甜瓜影院免费观看电视剧高清页面在常见家庭网络环境下优先提供 1080P 画质，并针对移动端自动调整码率。使用大屏设备时，建议保持播放器全屏并关闭后台占用带宽的应用；使用手机观看时，横屏模式能获得更完整的画面比例。</p>
+          <h3>五、台词与细节的二次阅读</h3>
+          <p>不少剧集的精彩之处藏在台词与道具细节里。甜瓜影院的剧情提要会标注关键台词与场景，方便在追剧后回看。对年代剧和职场剧而言，这类补充信息能显著降低理解门槛，也让二刷更有收获。</p>
+          <h3>六、形成稳定的追剧节奏</h3>
+          <p>建议把常看的剧集加入收藏，并按周整理一次片单。每周固定时间回看收藏列表，删掉已经不再感兴趣的条目，保持列表清爽。对于更新中的剧集，关注页面上的热播精选栏目，可以及时了解新的剧集动向与讨论热点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" class="alt-bg" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">HD Experience</span>
+        <h2 id="qualityTitle">高清体验：甜瓜影院在画质与流畅之间的取舍</h2>
+        <p>清晰度、加载速度与设备适配，是电视剧在线观看最常被讨论的三件事。甜瓜影院围绕这三点做了持续优化，让“免费观看电视剧高清”不只是一句口号。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院高清播放器在平板设备上的画质表现" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>自适应码率</h3>
+            <p>根据网络状况在清晰度档位之间平滑切换，避免频繁缓冲，弱网环境下优先保障连续播放。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1601944177325-f8867652837f?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院多端适配的手机与电视大屏对比" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>多端适配</h3>
+            <p>手机、平板与客厅大屏均可浏览，页面采用响应式布局，在窄屏下自动收起导航并放大触控区域。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="甜瓜影院剧集详情页的剧情与人物关系信息" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>信息辅助</h3>
+            <p>剧集详情配合人物关系与分集提要，减少来回跳转查找资料的时间，追剧节奏更连贯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于甜瓜影院免费观看电视剧高清的常见问题，点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">甜瓜影院可以免费观看电视剧高清吗？</button>
+          <div class="faq-a"><p>甜瓜影院以免费观看电视剧高清为基本定位，页面提供剧集速览、片单推荐与观看指引。高清指页面优先呈现 1080P 画质的剧集信息与播放体验，实际清晰度会随网络环境自动调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧库检索支持哪些关键词？</button>
+          <div class="faq-a"><p>支持剧名、题材与主演等文字组合，例如“悬疑”“长街有风”“都市 群像”。也可以直接点击题材标签按钮切换分类，检索与筛选均在浏览器端即时完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和“想看”按钮有什么作用？</button>
+          <div class="faq-a"><p>“想看”按钮会记录你的兴趣数量，收藏按钮可切换片单状态，两者都会即时反馈在本机页面上，方便下一次打开时快速找回关注的剧集。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海外剧是否有中文字幕？</button>
+          <div class="faq-a"><p>页面中的海外剧栏目会标注字幕与剧情速览信息，方便按语言习惯选择。具体字幕以剧集详情页的标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端浏览体验如何？</button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，窄屏下导航自动收起为菜单按钮，卡片改为单列排布，图片按容器比例缩放，触控按钮尺寸也做了放大处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把下一部想看的电视剧，交给甜瓜影院</h2>
+        <p>浏览热播精选、使用剧库检索、收藏你的片单，在高清画质下安静追完一个好故事。分享页面链接给同样爱看剧的朋友，一起交流剧情。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#hot">浏览热播精选</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>甜瓜影院</h4>
+        <p style="font-size:.9rem;margin:0;color:#a8cbc3">甜瓜影院免费观看电视剧高清，提供剧集速览、题材检索与观剧指南，帮助观众更从容地选择与追看电视剧。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热播精选</a></li>
+          <li><a href="#library">剧库检索</a></li>
+          <li><a href="#guide">观剧指南</a></li>
+          <li><a href="#quality">高清体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#library">都市情感</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">年代群像</a></li>
+          <li><a href="#library">海外佳剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#guide">追剧建议</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 甜瓜影院 · 电视剧高清内容导航</span>
+      <span>本页信息用于剧集浏览与观剧参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享给朋友</h3>
+    <p>复制下面的页面地址，粘贴到聊天窗口即可与朋友一起讨论剧情。</p>
+    <input type="text" id="shareInput" readonly aria-label="页面地址">
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"甜瓜影院",
+  "alternateName":"甜瓜影院免费观看电视剧高清",
+  "url":"https://www.tianguayingyuan.example/",
+  "description":"甜瓜影院免费观看电视剧高清，提供热播片单、题材检索与观剧指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianguayingyuan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"甜瓜影院可以免费观看电视剧高清吗？","acceptedAnswer":{"@type":"Answer","text":"甜瓜影院以免费观看电视剧高清为基本定位，页面提供剧集速览、片单推荐与观看指引。"}},
+    {"@type":"Question","name":"剧库检索支持哪些关键词？","acceptedAnswer":{"@type":"Answer","text":"支持剧名、题材与主演等文字组合，也可以点击题材标签按钮切换分类。"}},
+    {"@type":"Question","name":"收藏和想看按钮有什么作用？","acceptedAnswer":{"@type":"Answer","text":"想看按钮记录兴趣数量，收藏按钮切换片单状态，反馈即时显示在页面上。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+
+  if(navToggle&&navLinks){
+    navToggle.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      });
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+    var num=btn.querySelector('.num');
+    var liked=false;
+    btn.addEventListener('click',function(){
+      liked=!liked;
+      btn.classList.toggle('on',liked);
+      var val=liked?base+1:base;
+      num.textContent=val;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已加入想看，共 '+val+' 人想看':'已取消想看');
+    });
+  });
+
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('on',!on);
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已收藏，可在本机找回');
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var libCards=document.querySelectorAll('#libGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput?searchInput.value:'').trim().toLowerCase();
+    var visible=0;
+    libCards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.getAttribute('data-text')||'')+' '+card.textContent.toLowerCase();
+      var catOk=currentFilter==='all'||cat===currentFilter;
+      var qOk=!q||text.toLowerCase().indexOf(q)!==-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(emptyTip)emptyTip.style.display=visible===0?'block':'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+    searchInput.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();applyFilter();}
+    });
+  }
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var ans=item.querySelector('.faq-a');
+      var isOpen=item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        ans.style.maxHeight='0';
+        btn.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        ans.style.maxHeight=ans.scrollHeight+'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  var shareInput=document.getElementById('shareInput');
+  var pageUrl=window.location.href.split('#')[0];
+  function openModal(){
+    if(shareInput)shareInput.value=pageUrl;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn)shareBtn.addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){
+    if(e.target===modalMask)closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modalMask.classList.contains('show'))closeModal();
+  });
+
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+    return Promise.resolve();
+  }
+
+  document.getElementById('modalCopy').addEventListener('click',function(){
+    copyText(pageUrl).then(function(){
+      showToast('链接已复制，可以分享给朋友了');
+      closeModal();
+    }).catch(function(){
+      showToast('复制失败，请手动选择地址复制');
+    });
+  });
+})();
+</script>
+</body>
+</html>
