@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木瓜影院免费观看电视剧高清_木瓜影院在线追剧高清资源_木瓜影院电视剧免费播放平台</title>
+<meta name="description" content="木瓜影院提供免费观看电视剧高清服务，在线追剧高清资源持续更新，涵盖国产剧、都市剧与热门连续剧，支持多端观看，界面清爽、播放流畅。">
+<meta name="keywords" content="木瓜影院,免费观看电视剧,电视剧高清,在线追剧,高清资源,电视剧免费播放">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f9d8b;
+    --brand-dark:#137a6c;
+    --brand-light:#e6f6f3;
+    --accent:#f2a53c;
+    --ink:#1b2a33;
+    --muted:#5a6b75;
+    --line:#dbe6ea;
+    --bg:#f6faf9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(27,42,51,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  section{scroll-margin-top:78px;}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+  .logo{
+    font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand-dark);display:flex;align-items:center;gap:8px;
+  }
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));}
+  .nav-links{display:flex;gap:6px;list-style:none;align-items:center;}
+  .nav-links a{
+    display:inline-block;padding:8px 12px;border-radius:999px;
+    color:var(--muted);font-size:.94rem;transition:.22s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none;}
+  .nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(31,157,139,.28);}
+  .menu-toggle{
+    display:none;background:var(--brand-light);border:1px solid var(--line);
+    color:var(--brand-dark);border-radius:10px;padding:8px 12px;font-size:1rem;cursor:pointer;
+  }
+  .menu-toggle:focus-visible{outline:3px solid rgba(31,157,139,.35);}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#12655b 0%,#1f9d8b 55%,#33b39f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 20%,rgba(242,165,60,.35),transparent 46%),
+               radial-gradient(circle at 12% 88%,rgba(255,255,255,.16),transparent 40%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;padding:66px 0 72px;}
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.65rem);line-height:1.32;letter-spacing:.5px;}
+  .hero h1 span{color:#ffe1a8;}
+  .hero p.lead{margin-top:16px;font-size:1.03rem;color:#e9fbf7;max-width:36em;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+  .badge{
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+    padding:6px 14px;border-radius:999px;font-size:.86rem;color:#f4fffd;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+  .btn{
+    display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;font-size:.95rem;
+    transition:.22s;border:1px solid transparent;cursor:pointer;
+  }
+  .btn-primary{background:var(--accent);color:#3a2503;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#ffb954;transform:translateY(-2px);outline:none;box-shadow:0 8px 18px rgba(242,165,60,.36);}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);outline:none;}
+  .hero-visual{position:relative;}
+  .hero-visual img{border-radius:18px;box-shadow:0 20px 44px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.24);}
+  .hero-mini{
+    position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--ink);
+    border-radius:12px;padding:10px 16px;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;
+  }
+  .hero-mini b{color:var(--brand-dark);}
+
+  /* Section shared */
+  .section{padding:62px 0;}
+  .section-head{max-width:760px;margin-bottom:34px;}
+  .kicker{color:var(--brand-dark);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;}
+  .section h2{font-size:clamp(1.35rem,2.5vw,1.85rem);margin:8px 0 12px;line-height:1.4;}
+  .section-head p{color:var(--muted);font-size:.98rem;}
+
+  /* Feature grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;box-shadow:var(--shadow);transition:.25s;
+  }
+  .card:hover{transform:translateY(-4px);border-color:#b9e2da;box-shadow:0 14px 30px rgba(19,122,108,.14);}
+  .card h3{font-size:1.08rem;margin-bottom:10px;color:var(--brand-dark);}
+  .card p{color:var(--muted);font-size:.94rem;}
+  .icon-badge{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;font-weight:700;margin-bottom:14px;
+  }
+
+  /* Ranking list */
+  .rank-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;
+    font-size:.88rem;color:var(--muted);cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .chip:focus-visible{outline:3px solid rgba(31,157,139,.35);}
+  .rank-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  .rank-item{
+    display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px;transition:.25s;
+  }
+  .rank-item:hover{border-color:#b9e2da;box-shadow:0 10px 24px rgba(19,122,108,.12);transform:translateY(-2px);}
+  .rank-item img{width:104px;height:132px;object-fit:cover;border-radius:10px;flex-shrink:0;}
+  .rank-item .rank-no{
+    font-weight:800;color:var(--accent);font-size:.82rem;letter-spacing:1px;
+  }
+  .rank-item h3{font-size:1.02rem;margin:2px 0 6px;}
+  .rank-item .meta{font-size:.82rem;color:var(--muted);margin-bottom:8px;}
+  .tagline{display:inline-block;background:var(--brand-light);color:var(--brand-dark);border-radius:6px;padding:2px 8px;font-size:.76rem;margin-right:6px;}
+  .rank-item p.desc{font-size:.88rem;color:var(--muted);}
+
+  /* Search & filter */
+  .search-panel{
+    background:linear-gradient(135deg,#0f6d61,#1f9d8b);border-radius:18px;padding:30px;color:#fff;
+    display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;
+  }
+  .search-panel h2{font-size:1.35rem;margin-bottom:10px;}
+  .search-panel p{font-size:.92rem;color:#e2fbf6;}
+  .search-box{display:flex;gap:10px;background:#fff;padding:8px;border-radius:12px;box-shadow:var(--shadow);}
+  .search-box input{
+    flex:1;border:none;outline:none;padding:10px 12px;border-radius:8px;font-size:.95rem;color:var(--ink);
+  }
+  .search-box input:focus{box-shadow:inset 0 0 0 2px rgba(31,157,139,.4);}
+  .search-box button{
+    border:none;background:var(--brand);color:#fff;border-radius:8px;padding:0 20px;font-size:.92rem;cursor:pointer;transition:.2s;
+  }
+  .search-box button:hover{background:var(--brand-dark);}
+  .search-result{margin-top:12px;font-size:.86rem;color:#eafffb;min-height:1.4em;}
+
+  /* Article blocks */
+  .article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+  .article{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:.25s;display:flex;flex-direction:column;
+  }
+  .article:hover{box-shadow:0 14px 30px rgba(19,122,108,.14);transform:translateY(-3px);}
+  .article img{height:190px;width:100%;object-fit:cover;}
+  .article-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .article-body h3{font-size:1.05rem;line-height:1.5;}
+  .article-body p{font-size:.9rem;color:var(--muted);}
+  .article-foot{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:.82rem;
+    cursor:pointer;color:var(--muted);transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:#b06d0c;}
+  .like-btn.liked{background:#fff4e2;border-color:var(--accent);color:#b06d0c;font-weight:600;}
+
+  /* FAQ */
+  .faq-list{display:flex;flex-direction:column;gap:12px;max-width:900px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:.98rem;
+    font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;transition:.2s;
+  }
+  .faq-q:hover{color:var(--brand-dark);}
+  .faq-q .arrow{transition:.25s;color:var(--brand);}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;color:var(--muted);font-size:.92rem;}
+  .faq-item.open .faq-a{max-height:260px;padding:0 20px 18px;}
+
+  /* Stats band */
+  .stats{background:#0f6d61;color:#fff;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:44px 0;text-align:center;}
+  .stats-grid b{display:block;font-size:1.9rem;color:#ffd28a;line-height:1.2;}
+  .stats-grid span{font-size:.88rem;color:#d5f5ef;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,#ffe9c4,#fff8ee);
+    border-radius:18px;padding:38px;text-align:center;border:1px solid #f4dfb8;
+  }
+  .cta h2{color:#7a4c07;margin-bottom:12px;}
+  .cta p{color:#8a6420;max-width:46em;margin:0 auto 22px;font-size:.96rem;}
+
+  /* Footer */
+  footer{background:#10262c;color:#b8c9cf;padding:48px 0 26px;margin-top:20px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;}
+  footer h4{color:#fff;font-size:1rem;margin-bottom:14px;}
+  footer p,footer li{font-size:.88rem;line-height:1.9;}
+  footer ul{list-style:none;}
+  footer a:hover{color:#7fe0cf;}
+  .footer-bottom{
+    margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.82rem;color:#8ea3ab;
+  }
+  .foot-tags span{display:inline-block;margin:0 10px 8px 0;color:#9fb6bd;font-size:.82rem;}
+
+  /* Back to top */
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(19,122,108,.36);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-dark);}
+  #toTop:focus-visible{outline:3px solid rgba(31,157,139,.4);}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#10262c;color:#fff;padding:11px 20px;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:52px 0 58px;}
+    .hero-visual{max-width:520px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .stats-grid{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-block;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;flex-direction:column;align-items:stretch;gap:0;
+      padding:10px 16px 16px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:12px 10px;border-radius:8px;}
+    .section{padding:46px 0;}
+    .grid-3,.rank-grid,.article-grid,.search-panel,.footer-grid{grid-template-columns:1fr;}
+    .stats-grid{grid-template-columns:1fr 1fr;gap:14px;}
+    .hero-mini{left:8px;bottom:-14px;}
+    .rank-item img{width:86px;height:112px;}
+    .cta{padding:28px 20px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="木瓜影院首页"><span class="dot"></span>木瓜影院</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#features">观影特色</a></li>
+        <li><a href="#ranking">热播剧集</a></li>
+        <li><a href="#search">检索剧集</a></li>
+        <li><a href="#guides">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-label="木瓜影院品牌介绍">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>木瓜影院：<span>免费观看电视剧高清</span>，在线追剧一站直达</h1>
+        <p class="lead">木瓜影院专注为剧迷提供免费观看电视剧高清的在线体验，从都市情感到悬疑纪实，从国产长剧到热门连续剧，页面轻快、检索高效，让你在忙碌生活里随时打开、随时入戏。</p>
+        <div class="hero-badges">
+          <span class="badge">高清画质</span>
+          <span class="badge">免费观看</span>
+          <span class="badge">多端适配</span>
+          <span class="badge">剧集持续更新</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">本周热播榜单</a>
+          <a class="btn btn-ghost" href="#features">了解观影体验</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80" alt="木瓜影院在线观看电视剧高清的客厅大屏场景" loading="eager">
+        <div class="hero-mini">今日更新 <b>36</b> 部剧集 · 高清专区 <b>12</b> 个</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Why Mugua</div>
+        <h2>为追剧而生的播放体验，免费观看电视剧高清并不将就</h2>
+        <p>木瓜影院把“找剧快、播放稳、看着舒服”三件事做透，围绕电视剧高清播放打磨细节，让每一次打开都有明确期待。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">画</div>
+          <h3>高清画质稳定输出</h3>
+          <p>针对电视剧高清资源进行码率适配，弱网自动降档、强网保持清晰，人物面部与场景细节更耐看，长时间追剧也不刺眼。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">剧</div>
+          <h3>剧集分类清晰可寻</h3>
+          <p>按都市、悬疑、年代、家庭等维度整理剧集，配合关键词检索，免费观看电视剧高清不再是漫无目的翻页，而是快速定位。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">端</div>
+          <h3>多端自适应布局</h3>
+          <p>手机、平板、桌面浏览器均可流畅浏览，页面采用响应式网格与弹性图片，碎片时间在地铁里也能顺畅追完一集。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">记</div>
+          <h3>追剧进度心中有数</h3>
+          <p>为常看剧目提供清晰的信息卡：更新节奏、集数结构、题材标签一目了然，帮助你规划每晚的观剧时长与顺序。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">净</div>
+          <h3>版面克制阅读舒适</h3>
+          <p>以青绿色为主色，配合柔和中性色，减少视觉噪声；文字层级分明，长文介绍与剧集列表之间切换自然。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">荐</div>
+          <h3>编辑精选与口碑线索</h3>
+          <p>除热度排序外，还提供题材解读与观剧建议，让免费观看电视剧高清的入口背后，有更完整的选剧参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking -->
+  <section class="section" id="ranking" style="background:#eef7f5;">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Weekly Chart</div>
+        <h2>本周热播剧集榜：在线追剧高清资源的真实热度</h2>
+        <p>榜单综合更新频率、检索热度与观众反馈整理，可按题材筛选。以下剧目简介用于观影参考，方便你在木瓜影院快速找到想看的方向。</p>
+      </div>
+      <div class="rank-toolbar" role="group" aria-label="按题材筛选剧集">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="都市">都市</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="年代">年代</button>
+        <button class="chip" data-tag="家庭">家庭</button>
+      </div>
+      <div class="rank-grid" id="rankGrid">
+        <article class="rank-item" data-tag="都市">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=300&q=70" alt="都市剧《晨光里的站台》电视剧高清剧照" loading="lazy">
+          <div>
+            <div class="rank-no">TOP 01</div>
+            <h3>晨光里的站台</h3>
+            <div class="meta"><span class="tagline">都市</span>更新至 24 集 · 口碑上升</div>
+            <p class="desc">以城市通勤线为背景的群像故事，节奏温和、台词生活化，适合晚间连看两集，是免费观看电视剧高清的热门选择。</p>
+          </div>
+        </article>
+        <article class="rank-item" data-tag="悬疑">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=70" alt="悬疑剧《雾线之外》高清剧集画面" loading="lazy">
+          <div>
+            <div class="rank-no">TOP 02</div>
+            <h3>雾线之外</h3>
+            <div class="meta"><span class="tagline">悬疑</span>更新至 18 集 · 高讨论度</div>
+            <p class="desc">以小镇调查为线索逐步展开，信息密度高，适合喜欢边看边推理的观众，高清画面中细节铺垫值得留意。</p>
+          </div>
+        </article>
+        <article class="rank-item" data-tag="年代">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=300&q=70" alt="年代剧《长街灯火》电视剧高清场景" loading="lazy">
+          <div>
+            <div class="rank-no">TOP 03</div>
+            <h3>长街灯火</h3>
+            <div class="meta"><span class="tagline">年代</span>全 36 集 · 适合连播</div>
+            <p class="desc">围绕一条老街的变迁与几代人的选择展开，服化道细节丰富，在木瓜影院可完整回看，追剧节奏自由安排。</p>
+          </div>
+        </article>
+        <article class="rank-item" data-tag="家庭">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=300&q=70" alt="家庭剧《厨房里的四季》高清剧集截图" loading="lazy">
+          <div>
+            <div class="rank-no">TOP 04</div>
+            <h3>厨房里的四季</h3>
+            <div class="meta"><span class="tagline">家庭</span>更新至 30 集 · 治愈向</div>
+            <p class="desc">以一日三餐串起家庭关系的变化，情绪浓度适中，适合与家人一起在线追剧，电视剧高清播放更显食物质感。</p>
+          </div>
+        </article>
+        <article class="rank-item" data-tag="都市">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=300&q=70" alt="都市剧《第三十七层》高清画面" loading="lazy">
+          <div>
+            <div class="rank-no">TOP 05</div>
+            <h3>第三十七层</h3>
+            <div class="meta"><span class="tagline">都市</span>更新至 12 集 · 新剧推荐</div>
+            <p class="desc">聚焦写字楼里的人际与成长，剧情推进干净利落，是近期木瓜影院免费观看电视剧高清列表中点击上升较快的一部。</p>
+          </div>
+        </article>
+        <article class="rank-item" data-tag="悬疑">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=300&q=70" alt="悬疑剧《回声档案》电视剧高清剧照" loading="lazy">
+          <div>
+            <div class="rank-no">TOP 06</div>
+            <h3>回声档案</h3>
+            <div class="meta"><span class="tagline">悬疑</span>全 20 集 · 完结可刷</div>
+            <p class="desc">双线叙事结构，适合一次看完。建议在安静环境里用高清模式观看，音效与画面信息相互配合，体验更完整。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search -->
+  <section class="section" id="search">
+    <div class="wrap">
+      <div class="search-panel">
+        <div>
+          <h2>快速检索你想看的剧集</h2>
+          <p>输入剧名、题材或关键词，页面会即时给出匹配提示。搜索只在本页剧集列表内进行，帮助你更快开始免费观看电视剧高清。</p>
+        </div>
+        <div>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="例如：都市、悬疑、晨光" aria-label="搜索剧集关键词">
+            <button type="button" id="searchBtn">检索</button>
+          </div>
+          <div class="search-result" id="searchResult" aria-live="polite">当前共收录 6 部精选剧集，全部支持高清播放。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section class="section" id="guides" style="background:#eef7f5;">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Viewing Guide</div>
+        <h2>追剧指南：把电视剧高清资源看得更明白</h2>
+        <p>从选剧到播放，从单集观看到整季规划，这里整理了与在线追剧高清资源相关的实用建议，帮助你更高效地安排观看。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=700&q=70" alt="客厅大屏观看电视剧高清的舒适场景" loading="lazy">
+          <div class="article-body">
+            <h3>如何挑选适合自己的剧集方向</h3>
+            <p>先确定观看时段与精力：通勤碎片时间适合单集节奏明快的都市题材，周末整块时间更适合年代剧与悬疑长线故事。题材筛选与关键词检索结合使用，能显著减少翻找成本。</p>
+            <div class="article-foot">
+              <span>2026年12月3日 · 选剧方法</span>
+              <button class="like-btn" data-count="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=700&q=70" alt="夜间在线追剧高清电视剧的桌面设备" loading="lazy">
+          <div class="article-body">
+            <h3>高清播放时的画面与网络建议</h3>
+            <p>观看电视剧高清内容时，优先保证稳定网络，避免同时进行大流量下载。若出现短暂缓冲，可先切换清晰度再恢复，观感会更连贯。屏幕亮度过高时适当调低，长时间观看更舒适。</p>
+            <div class="article-foot">
+              <span>2026年12月3日 · 播放技巧</span>
+              <button class="like-btn" data-count="96">♡ 96</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70" alt="手机端免费观看电视剧高清的界面展示" loading="lazy">
+          <div class="article-body">
+            <h3>移动端追剧的节奏管理</h3>
+            <p>移动端收看更方便，但也容易一口气看到深夜。给每集设定固定结束点，或在两集之间留出几分钟，能让追剧成为放松而不是负担。木瓜影院的页面结构清晰，便于随时暂停。</p>
+            <div class="article-foot">
+              <span>2026年12月3日 · 移动观影</span>
+              <button class="like-btn" data-count="74">♡ 74</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=700&q=70" alt="与家人一起在木瓜影院观看电视剧高清" loading="lazy">
+          <div class="article-body">
+            <h3>家庭共看与题材选择</h3>
+            <p>与家人共看时，优先选择情绪温和、叙事清晰的家庭剧或年代剧。提前了解剧集基本信息，可以减少中途换剧的情况，让在线追剧的夜晚更完整，也更有交流话题。</p>
+            <div class="article-foot">
+              <span>2026年12月3日 · 家庭共看</span>
+              <button class="like-btn" data-count="63">♡ 63</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="wrap stats-grid">
+      <div><b>1,200+</b><span>部剧集收录参考</span></div>
+      <div><b>36</b><span>每日更新剧集</span></div>
+      <div><b>12</b><span>高清专题分类</span></div>
+      <div><b>7×24</b><span>随时在线追剧</span></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于免费观看电视剧高清的常见问题</h2>
+        <p>集中解答观看方式、清晰度与剧集更新等疑问，帮助你更快熟悉木瓜影院的使用方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">木瓜影院的电视剧高清资源多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>页面会按剧集更新节奏整理信息，日常保持稳定更新。热门剧集通常随播出进度同步调整条目，具体集数以页面剧集信息卡显示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费观看电视剧高清需要注册账号吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>浏览剧集信息与使用检索功能无需注册。建议保持网络通畅并使用较新版本浏览器，以获得更稳定的高清播放与页面交互体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线追剧时画面卡顿可以怎么处理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以先暂停片刻等待缓冲，或切换到与当前网络匹配的清晰度；同时关闭后台大流量应用。若仍然反复缓冲，建议更换网络环境后再试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到某一类题材的电视剧？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>使用本页的题材筛选按钮或检索框，输入“都市”“悬疑”“年代”“家庭”等关键词即可查看对应剧集，再结合简介判断是否符合自己的观看偏好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上观看高清剧集体验如何？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，图片与文字会自动适配屏幕宽度，剧集列表变为单列排列，便于单手浏览与快速切换剧集。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-label="开始追剧">
+    <div class="wrap">
+      <div class="cta">
+        <h2>今晚就从一部好剧开始</h2>
+        <p>在木瓜影院，免费观看电视剧高清是一件轻松的事。挑一部题材合口味的剧集，安排好观看节奏，让高清画面与完整故事陪你度过安静的夜晚。</p>
+        <a class="btn btn-primary" href="#ranking">查看热播剧集</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>木瓜影院</h4>
+        <p>木瓜影院围绕免费观看电视剧高清与在线追剧场景，提供清晰的信息组织与顺畅的浏览体验，覆盖都市、悬疑、年代与家庭等常见题材。</p>
+        <div class="foot-tags">
+          <span># 电视剧高清</span><span># 在线追剧</span><span># 高清资源</span><span># 免费播放</span>
+        </div>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#features">观影特色</a></li>
+          <li><a href="#ranking">热播剧集</a></li>
+          <li><a href="#search">检索剧集</a></li>
+          <li><a href="#guides">追剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于观看</h4>
+        <p>页面剧集信息用于观影参考，持续更新题材与榜单。建议使用稳定网络观看电视剧高清内容，合理安排每晚观看时长，享受更舒适的追剧节奏。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 木瓜影院 · 品牌官方网站</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // Mobile nav toggle
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Tag filter
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#rankGrid .rank-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.getAttribute('data-tag');
+      items.forEach(function(item){
+        var show = tag === 'all' || item.getAttribute('data-tag') === tag;
+        item.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // Search filter
+  var input = document.getElementById('searchInput');
+  var btn = document.getElementById('searchBtn');
+  var result = document.getElementById('searchResult');
+  function doSearch(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      items.forEach(function(i){ i.style.display = ''; });
+      result.textContent = '当前共收录 6 部精选剧集，全部支持高清播放。';
+      return;
+    }
+    var count = 0;
+    items.forEach(function(item){
+      var text = item.textContent.toLowerCase() + item.getAttribute('data-tag');
+      var match = text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    result.textContent = count > 0
+      ? '找到 ' + count + ' 部与“' + input.value.trim() + '”相关的剧集，可继续下拉查看。'
+      : '暂未匹配到相关剧集，可尝试“都市”“悬疑”“年代”“家庭”等关键词。';
+  }
+  btn.addEventListener('click', doSearch);
+  input.addEventListener('keyup', function(e){
+    if(e.key === 'Enter') doSearch();
+  });
+  input.addEventListener('input', function(){
+    if(input.value.trim() === '') doSearch();
+  });
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已点赞，感谢你的反馈');
+      } else {
+        btn.textContent = '♡ ' + base;
+      }
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(f){
+        f.classList.remove('open');
+        f.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2000);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "木瓜影院",
+  "alternateName": "木瓜影院免费观看电视剧高清",
+  "url": "https://www.muguacinema.example/",
+  "description": "木瓜影院提供免费观看电视剧高清服务，在线追剧高清资源持续更新，涵盖都市、悬疑、年代与家庭等题材。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.muguacinema.example/#search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "木瓜影院",
+    "foundingDate": "2019",
+    "description": "专注电视剧高清播放与在线追剧体验的品牌官方网站。"
+  }
+}
+</script>
+</body>
+</html>
