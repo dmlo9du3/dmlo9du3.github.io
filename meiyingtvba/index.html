@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影tv_魅影tv影视平台_魅影tv在线观看</title>
+<meta name="description" content="魅影tv是集高清影视、剧集、纪录片与综艺为一体的在线视频平台，提供多端同步、个性化推荐与稳定流畅的观看体验，随时随地畅享魅影tv精彩内容。">
+<meta name="keywords" content="魅影tv,魅影tv影视平台,魅影tv在线观看">
+<meta name="theme-color" content="#1b2a49">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "魅影tv",
+  "url": "https://www.example.com/",
+  "description": "魅影tv在线视频平台，提供高清影视剧集、纪录片与综艺内容，多端同步观看。",
+  "brand": { "@type": "Brand", "name": "魅影tv" },
+  "sameAs": ["https://www.example.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "魅影tv",
+  "url": "https://www.example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b4ff2;
+  --brand-2:#6d4bf6;
+  --accent:#00c2b2;
+  --ink:#1b2a49;
+  --ink-2:#41506b;
+  --muted:#6d7b93;
+  --line:#dfe5f1;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(27,42,73,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:64px 0;}
+.section-head{max-width:760px;margin-bottom:34px;}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:10px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:.72em 1.4em;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(43,79,242,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(43,79,242,.36);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);}
+.btn:focus-visible,.nav-link:focus-visible,.faq-q:focus-visible,.chip:focus-visible{outline:3px solid rgba(43,79,242,.45);outline-offset:2px;}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--ink);}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;}
+.logo em{font-style:normal;color:var(--brand);}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0;}
+.nav-link{display:block;padding:.5em .85em;border-radius:10px;font-size:.94rem;font-weight:500;color:var(--ink-2);transition:.2s;}
+.nav-link:hover{background:#eef2ff;color:var(--brand);}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.toggle-btn{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;}
+.toggle-btn span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s;}
+.menu-open .toggle-btn span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-open .toggle-btn span:nth-child(2){opacity:0;}
+.menu-open .toggle-btn span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#1b2a49 0%,#243b6b 55%,#2b4ff2 130%);color:#fff;position:relative;overflow:hidden;}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;background:radial-gradient(ellipse at center,rgba(0,194,178,.35),transparent 65%);pointer-events:none;}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:72px 0 84px;}
+.hero h1{color:#fff;margin-bottom:.4em;}
+.hero h1 span{background:linear-gradient(90deg,#8fb2ff,#63e6d8);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p{color:#d5def2;max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+.hero .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff;}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16);}
+.hero-badge{position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--ink);border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);font-size:.86rem;font-weight:600;}
+.hero-badge b{color:var(--brand);font-size:1.15rem;display:block;}
+.hero-stats{display:flex;gap:30px;margin-top:34px;flex-wrap:wrap;}
+.hero-stats div b{display:block;font-size:1.4rem;color:#fff;}
+.hero-stats div span{font-size:.85rem;color:#b9c6df;}
+
+/* card grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(27,42,73,.14);border-color:#c9d6ff;}
+.card .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e8edff,#e6fbf8);font-size:1.25rem;margin-bottom:16px;}
+.card h3{margin-bottom:.4em;}
+.card p{font-size:.94rem;margin-bottom:0;}
+
+/* filter */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5em 1.1em;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-weight:500;}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(43,79,242,.28);}
+.filter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.show-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;}
+.show-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(27,42,73,.14);}
+.show-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.show-body{padding:18px 20px 22px;}
+.show-body .tag{display:inline-block;font-size:.75rem;color:var(--brand);background:#eef2ff;border-radius:6px;padding:2px 8px;margin-bottom:10px;font-weight:600;}
+.show-body h3{font-size:1.05rem;margin-bottom:.35em;}
+.show-body p{font-size:.9rem;margin:0;color:var(--muted);}
+.empty-tip{display:none;padding:30px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty-tip.show{display:block;}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.checklist{list-style:none;padding:0;margin:20px 0 0;}
+.checklist li{position:relative;padding-left:30px;margin-bottom:14px;color:var(--ink-2);font-size:.96rem;}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:#e6fbf8;color:var(--accent);font-size:.78rem;display:grid;place-items:center;font-weight:700;}
+
+/* moments */
+.moment-list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.moment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);transition:.25s;}
+.moment:hover{border-color:#c9d6ff;transform:translateY(-4px);}
+.moment time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+.moment h3{font-size:1.02rem;margin:.5em 0 .4em;}
+.moment p{font-size:.9rem;margin:0;color:var(--muted);}
+.actions-row{display:flex;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap;}
+.icon-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38em .9em;font-size:.82rem;cursor:pointer;color:var(--muted);transition:.2s;}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.active{background:#eef2ff;border-color:var(--brand);color:var(--brand);font-weight:600;}
+
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.25s;}
+.review:hover{transform:translateY(-4px);border-color:#c9d6ff;}
+.review .stars{color:#f5a623;font-size:.9rem;letter-spacing:2px;margin-bottom:10px;}
+.review blockquote{margin:0 0 16px;font-size:.95rem;color:var(--ink-2);}
+.review .who{display:flex;align-items:center;gap:10px;margin-top:auto;}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;}
+.who b{font-size:.9rem;display:block;}
+.who span{font-size:.78rem;color:var(--muted);}
+
+/* faq */
+.faq-list{display:grid;gap:14px;max-width:880px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s;}
+.faq-item.open{border-color:#c9d6ff;box-shadow:var(--shadow);}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.85rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 22px;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:20px;}
+.faq-a p{font-size:.93rem;margin:0;color:var(--muted);}
+
+/* cta band */
+.cta{background:linear-gradient(135deg,#20336b,#2b4ff2 70%,#00c2b2 160%);color:#fff;border-radius:24px;padding:52px clamp(24px,5vw,64px);display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;box-shadow:0 24px 60px rgba(43,79,242,.28);}
+.cta h2{color:#fff;}
+.cta p{color:#d9e2f8;margin-bottom:0;}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;}
+.cta-form input{flex:1 1 220px;padding:.85em 1.1em;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;outline:none;}
+.cta-form input::placeholder{color:#c2cee9;}
+.cta-form input:focus{border-color:#fff;background:rgba(255,255,255,.2);}
+.form-note{font-size:.82rem;color:#cfdcf7;margin-top:10px;width:100%;text-align:right;}
+
+/* footer */
+.site-footer{background:#16213c;color:#b9c6df;padding:56px 0 26px;margin-top:64px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:10px;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-brand p{font-size:.9rem;color:#9fb0cf;max-width:34ch;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.83rem;color:#8395b8;}
+.footer-bottom a{color:#a9b9d6;}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#1b2a49;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{position:fixed;inset:0;background:rgba(22,33,60,.55);display:none;place-items:center;padding:20px;z-index:150;}
+.modal-mask.show{display:grid;}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:30px;box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative;animation:pop .25s ease;}
+@keyframes pop{from{transform:translateY(12px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+.modal h3{margin-bottom:.5em;}
+.modal p{font-size:.93rem;color:var(--muted);}
+.modal .close{position:absolute;right:14px;top:12px;border:0;background:#eef2ff;color:var(--ink);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7em .9em;font-size:.92rem;font-family:inherit;margin-bottom:12px;outline:none;}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);}
+.modal textarea{min-height:90px;resize:vertical;}
+
+.back-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(43,79,242,.35);opacity:0;pointer-events:none;transition:.3s;z-index:90;}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-2);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:36px;padding:56px 0 64px;}
+  .hero-figure{order:-1;max-width:620px;}
+  .grid-3,.filter-grid,.moment-list,.review-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:32px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+  .cta-form{justify-content:flex-start;}
+  .form-note{text-align:left;}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:12px 4vw 18px;gap:2px;
+    display:none;box-shadow:0 18px 30px rgba(27,42,73,.1);
+  }
+  .menu-open .nav-links{display:flex;}
+  .toggle-btn{display:block;}
+  .nav-tools .btn{display:none;}
+  .grid-3,.filter-grid,.moment-list,.review-grid{grid-template-columns:1fr;}
+  .section{padding:46px 0;}
+  .hero-stats{gap:20px;}
+  .hero-badge{left:8px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;gap:8px;}
+  .site-footer{margin-top:46px;padding-top:44px;}
+  .modal{padding:24px;}
+}
+@media (max-width:420px){
+  body{font-size:15px;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="魅影tv 首页">
+      <span class="dot">影</span>
+      <span>魅影<em>tv</em></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#about">平台简介</a></li>
+        <li><a class="nav-link" href="#library">精选片库</a></li>
+        <li><a class="nav-link" href="#experience">观看体验</a></li>
+        <li><a class="nav-link" href="#news">动态资讯</a></li>
+        <li><a class="nav-link" href="#reviews">用户口碑</a></li>
+        <li><a class="nav-link" href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-primary" href="#experience">立即体验</a>
+      <button class="toggle-btn" id="toggleBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#8fb2ff">魅影tv · 在线视频平台</span>
+        <h1 id="heroTitle">魅影tv，把好故事<span>留在每一帧</span></h1>
+        <p>魅影tv是一个以高清影视内容为核心的在线视频平台，覆盖剧集、电影、纪录片与综艺四大内容板块，支持多端同步与智能续播。我们相信，好的观看体验不只是清晰度，更是节奏、氛围与陪伴感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#experience">了解魅影tv体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,000+</b><span>小时内容储备</span></div>
+          <div><b>4 大</b><span>内容板块</span></div>
+          <div><b>多端</b><span>无缝同步观看</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=80" alt="魅影tv 首页界面的影视内容浏览场景" width="900" height="620" loading="eager">
+        <div class="hero-badge">
+          <b>4K 高清</b>
+          魅影tv 画质体验
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台简介</span>
+        <h2 id="aboutTitle">关于魅影tv：让每一次打开都值得</h2>
+        <p>魅影tv从创立之初就专注一件事：把清晰、稳定、有温度的影视观看体验送到每一位用户面前。平台围绕内容筛选、播放体验与个性化推荐持续打磨，让「找片」和「看片」都变得轻松自然。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>精选内容机制</h3>
+          <p>魅影tv的片库由内容编辑团队分主题、分类型持续整理，剧集、电影、纪录片与综艺按观看场景重新归类，帮助用户更快找到当下想看的作品。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>稳定流畅播放</h3>
+          <p>魅影tv通过码率自适应与多节点调度，降低缓冲等待，在网络波动时自动调整画质，让观看过程尽量保持连贯，不打断剧情节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>个性化推荐</h3>
+          <p>基于观看偏好与收藏记录，魅影tv会在首页与片库页提供更贴合口味的推荐，同时保留手动筛选能力，让推荐与自主选择并行。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端同步</h3>
+          <p>手机、平板、电脑与电视端的魅影tv账号进度互通，通勤路上看到一半的剧集，回到客厅可以接着播放，观看节奏由你掌握。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>观看环境友好</h3>
+          <p>魅影tv提供深色观看模式与播放界面精简选项，夜间看片时减少刺眼干扰，长时间追剧也能保持舒适的视觉体验。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>社区化讨论</h3>
+          <p>每部作品下都有主题讨论区，用户可以交流剧情理解与观后感，魅影tv鼓励理性表达，让内容之外多一层人与人的连接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- library -->
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选片库</span>
+        <h2 id="libraryTitle">魅影tv 精选片库与主题合集</h2>
+        <p>按类型筛选魅影tv的精选内容，从悬疑剧集到自然纪录片，从都市情感到人文综艺，多种观看口味都能找到对应的入口。点击标签即可快速过滤。</p>
+      </div>
+      <div class="chips" id="chips" role="tablist" aria-label="内容类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="剧集" role="tab" aria-selected="false">剧集</button>
+        <button class="chip" data-filter="电影" role="tab" aria-selected="false">电影</button>
+        <button class="chip" data-filter="纪录片" role="tab" aria-selected="false">纪录片</button>
+        <button class="chip" data-filter="综艺" role="tab" aria-selected="false">综艺</button>
+      </div>
+      <div class="filter-grid" id="filterGrid">
+        <article class="show-card" data-type="剧集">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80" alt="魅影tv 悬疑剧集《雾港来信》的画面氛围" width="700" height="440" loading="lazy">
+          <div class="show-body">
+            <span class="tag">剧集</span>
+            <h3>雾港来信</h3>
+            <p>一座海港小城的旧案重启，线索藏在信件与潮汐之间，节奏克制却步步收紧。</p>
+          </div>
+        </article>
+        <article class="show-card" data-type="剧集">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="魅影tv 都市剧集《夜航线》的城市夜景" width="700" height="440" loading="lazy">
+          <div class="show-body">
+            <span class="tag">剧集</span>
+            <h3>夜航线</h3>
+            <p>夜班出租车司机与乘客的短暂交集，串起一座城市不为人知的温柔与疲惫。</p>
+          </div>
+        </article>
+        <article class="show-card" data-type="电影">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="魅影tv 电影《回声之下》的影院放映画面" width="700" height="440" loading="lazy">
+          <div class="show-body">
+            <span class="tag">电影</span>
+            <h3>回声之下</h3>
+            <p>关于声音工程师与一座剧院的故事，用听觉细节讲完一场漫长的告别。</p>
+          </div>
+        </article>
+        <article class="show-card" data-type="电影">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="魅影tv 电影《光年以北》的星空公路场景" width="700" height="440" loading="lazy">
+          <div class="show-body">
+            <span class="tag">电影</span>
+            <h3>光年以北</h3>
+            <p>一段跨越时区的旅途，两个陌生人在公路上交换各自的答案与迟疑。</p>
+          </div>
+        </article>
+        <article class="show-card" data-type="纪录片">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=80" alt="魅影tv 自然纪录片《山水有信》的山谷画面" width="700" height="440" loading="lazy">
+          <div class="show-body">
+            <span class="tag">纪录片</span>
+            <h3>山水有信</h3>
+            <p>跟随镜头进入高原与河谷，记录季节更替中人与自然的相处方式。</p>
+          </div>
+        </article>
+        <article class="show-card" data-type="综艺">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="魅影tv 人文综艺《夜聊现场》的舞台灯光" width="700" height="440" loading="lazy">
+          <div class="show-body">
+            <span class="tag">综艺</span>
+            <h3>夜聊现场</h3>
+            <p>没有剧本的深夜对谈，嘉宾带着各自的故事坐到一起，聊生活也聊选择。</p>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">暂时没有该类型内容，试试切换其他标签。</div>
+    </div>
+  </section>
+
+  <!-- experience -->
+  <section class="section" id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看体验</span>
+        <h2 id="expTitle">魅影tv 的观看体验细节</h2>
+        <p>魅影tv把体验拆成看得见与看不见两部分：看得见的是清晰画面与简洁界面，看不见的是背后的播放调度与内容分发。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>从打开到播放，尽量少一步</h3>
+          <p>魅影tv首页按照使用频率组织内容模块，继续观看、收藏更新与精选推荐放在最前。用户不必层层点击才能回到上次观看的位置，打开页面即可续播。</p>
+          <p>播放页减少了与观看无关的干扰元素，控制栏会在静置后自动淡出，把画面还给内容本身。字幕、音轨与倍速等常用设置集中在同一区域，便于快速调整。</p>
+          <ul class="checklist">
+            <li>码率自适应，网络波动时自动平滑切换清晰度</li>
+            <li>观看进度跨设备同步，支持手动标记集数</li>
+            <li>深色观看模式，夜间追剧减少视觉疲劳</li>
+            <li>收藏与追更提醒，剧集更新及时可见</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=80" alt="魅影tv 多设备观看场景：客厅电视与手中的平板" width="800" height="560" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- news -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">魅影tv 近期动态与内容观察</h2>
+        <p>内容编排、播放优化与社区活动的最新进展，都可以在这里找到。以下为魅影tv 2026 年冬季的内容与产品动态。</p>
+      </div>
+      <div class="moment-list">
+        <article class="moment">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季剧集片单上线</h3>
+          <p>魅影tv冬季剧集片单集中上线十余部新作，覆盖悬疑、都市与年代题材，首页与片库页均已同步更新主题合集。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="86"><span>♡</span> <span class="num">86</span></button>
+            <button class="icon-btn save-btn"><span>☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="moment">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>播放器清晰度调度升级</h3>
+          <p>魅影tv播放器完成新一轮码率调度升级，弱网环境下的起播速度与画面稳定性得到改善，缓冲等待时间进一步缩短。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="72"><span>♡</span> <span class="num">72</span></button>
+            <button class="icon-btn save-btn"><span>☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="moment">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>纪录片专题「山水有信」上线</h3>
+          <p>魅影tv推出自然纪录片专题，以四季与山川为线索重新组织片库，专题内提供导演手记与拍摄地介绍。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="118"><span>♡</span> <span class="num">118</span></button>
+            <button class="icon-btn save-btn"><span>☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="moment">
+          <time datetime="2026-11-09">2026-11-09</time>
+          <h3>社区讨论区话题运营启动</h3>
+          <p>魅影tv社区围绕热播剧集展开主题讨论，用户可在作品页下方参与观后感交流，优质内容会在专题页展示。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="54"><span>♡</span> <span class="num">54</span></button>
+            <button class="icon-btn save-btn"><span>☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="moment">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>电视端界面改版</h3>
+          <p>魅影tv电视端完成界面改版，增大焦点区域并优化遥控器操作路径，减少在沙发上的操作步骤。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="93"><span>♡</span> <span class="num">93</span></button>
+            <button class="icon-btn save-btn"><span>☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="moment">
+          <time datetime="2026-10-21">2026-10-21</time>
+          <h3>人文综艺《夜聊现场》回归</h3>
+          <p>《夜聊现场》新一季在魅影tv上线，延续无剧本对谈形式，关注普通人的日常选择与职业故事。</p>
+          <div class="actions-row">
+            <button class="icon-btn like-btn" data-base="140"><span>♡</span> <span class="num">140</span></button>
+            <button class="icon-btn save-btn"><span>☆</span> 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- reviews -->
+  <section class="section" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户口碑</span>
+        <h2 id="reviewsTitle">用户眼里的魅影tv</h2>
+        <p>来自不同观看习惯的反馈，覆盖通勤、家庭与深夜独处等场景。以下评价由魅影tv社区用户授权展示。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“通勤时用手机看两集，回家在电视上接着播，进度完全对得上。魅影tv的多端同步是我继续用下去的主要理由。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林先生</b><span>剧集用户 · 上海</span></div>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <blockquote>“纪录片专题做得很用心，不是简单堆片单，会有拍摄背景和延伸阅读。晚上看《山水有信》很安静，画质也稳。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周女士</b><span>纪录片爱好者 · 成都</span></div>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>“续播功能做得好，打开就是上次那一集的进度。界面也没有花里胡哨的推荐轰炸，魅影tv用着比较省心。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈同学</b><span>学生用户 · 武汉</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于魅影tv 的常见问题</h2>
+        <p>整理了一些使用魅影tv时经常被问到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影tv支持哪些设备观看？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>魅影tv目前支持手机、平板、电脑与电视端观看，页面会自适应不同屏幕尺寸。登录同一账号后，观看进度与收藏记录可跨设备同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么魅影tv的画质会自动变化？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>魅影tv采用码率自适应策略，会根据当前网络状况自动调整清晰度，以减少缓冲与卡顿。网络恢复稳定后，画质会自动回到较高水平。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何找到适合自己的内容？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以在片库页按剧集、电影、纪录片、综艺等标签筛选，也可以在首页查看主题合集。魅影tv会根据观看与收藏记录提供个性化推荐，同时保留手动筛选入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影tv的收藏和追更有什么区别？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>收藏是将作品加入个人片单，便于之后查找；追更针对连载内容，更新后会出现在追更提醒中。两者可以同时使用，互不冲突。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时如何减少夜间屏幕干扰？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>播放页提供深色观看模式，可在设置中开启。开启后界面亮度降低，控制栏也会更克制，适合夜间或光线较暗的环境中观看魅力tv内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- cta -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">加入魅影tv，开始你的下一段观看旅程</h2>
+          <p>留下联系方式，获取魅影tv的内容片单与功能更新提示。我们会把值得看的内容，准时送到你面前。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-ghost" type="submit" style="background:#fff;color:#1b2a49;border-color:#fff;">预约订阅</button>
+            <div class="form-note" id="formNote">订阅后可随时退订，我们只发送与魅影tv相关的内容。</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:#fff;margin-bottom:12px;">
+          <span class="dot">影</span>
+          <span>魅影<em style="color:#8fb2ff;">tv</em></span>
+        </div>
+        <p>魅影tv，专注高清影视内容与流畅观看体验的在线视频平台，提供剧集、电影、纪录片与综艺内容，多端同步，随心观看。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#library">魅影tv 剧集</a></li>
+          <li><a href="#library">魅影tv 电影</a></li>
+          <li><a href="#library">魅影tv 纪录片</a></li>
+          <li><a href="#library">魅影tv 综艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解平台</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#experience">观看体验</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top" class="open-modal" data-modal="reportModal">问题反馈</a></li>
+          <li><a href="#top" class="open-modal" data-modal="submitModal">内容投稿</a></li>
+          <li><a href="#top" id="copyLink">复制链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 魅影tv · 在线视频平台 · 本站内容仅用于品牌展示</span>
+      <span><a href="#top">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>遇到播放异常、内容错误或其他问题，请简要描述，我们会尽快跟进处理。</p>
+    <textarea id="reportText" placeholder="请描述你遇到的问题…"></textarea>
+    <button class="btn btn-primary" id="reportSend">提交反馈</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">内容投稿</h3>
+    <p>欢迎向魅影tv推荐或投稿内容线索，请填写以下信息。</p>
+    <input type="text" id="submitName" placeholder="你的称呼">
+    <input type="email" id="submitMail" placeholder="联系邮箱">
+    <textarea id="submitText" placeholder="内容简介或推荐理由…"></textarea>
+    <button class="btn btn-primary" id="submitSend">提交投稿</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggleBtn = document.getElementById('toggleBtn');
+  var header = document.querySelector('.site-header');
+  toggleBtn.addEventListener('click', function(){
+    var open = header.classList.toggle('menu-open');
+    toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click', function(){
+      header.classList.remove('menu-open');
+      toggleBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 片库标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filterGrid .show-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var type = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = type === 'all' || card.getAttribute('data-type') === type;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var active = btn.classList.toggle('active');
+      numEl.textContent = active ? base + 1 : base;
+      btn.querySelector('span').textContent = active ? '♥' : '♡';
+      showToast(active ? '已点赞，感谢支持！' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.querySelector('span').textContent = active ? '★' : '☆';
+      btn.lastChild.textContent = active ? ' 已收藏' : ' 收藏';
+      showToast(active ? '已加入魅影tv收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(willOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* CTA 表单提示 */
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址，格式例如 name@example.com';
+      formNote.style.color = '#ffd7d7';
+      emailInput.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，魅影tv 的片单与更新会发送至 ' + val;
+    formNote.style.color = '#e6fbf8';
+    ctaForm.reset();
+    showToast('订阅成功，感谢关注魅影tv');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 弹窗：反馈 / 投稿 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.querySelectorAll('.open-modal').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal(link.getAttribute('data-modal'));
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ closeModals(); }
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeModals);
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModals(); }
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    if(!t){ showToast('请先填写问题描述'); return; }
+    document.getElementById('reportText').value = '';
+    closeModals();
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('submitName').value.trim();
+    var text = document.getElementById('submitText').value.trim();
+    if(!name || !text){ showToast('请填写称呼与内容简介'); return; }
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitMail').value = '';
+    document.getElementById('submitText').value = '';
+    closeModals();
+    showToast('投稿已收到，我们会尽快查看');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
